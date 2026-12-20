@@ -3,13 +3,13 @@
   <img src="6nd1vmirw0q01.gif" alt="MNfine Pixel Art Banner" width="100%">
 </p>
 
-# Hi, I’m Hồ Thị Minh Ngọc (MNfine)
+# Hi, I’m Minh Ngọc (MNfine)
 
 I’m a fourth-year Information Technology student at UIT, VNU-HCM. I build full-stack web applications with React, TypeScript and Python. I’ve led teams building a flight booking platform and an interactive 3D fire safety map.
 
 [Portfolio](https://mnfine.github.io/mnfine-portfolio/) · [Thesis overview](https://mnfine.github.io/mnfine-portfolio/#cive) · [CIVE on GitHub](https://github.com/datachain-uit/CIVE)
 
-## CIVE — Controlled Incremental Value Evaluation
+## CIVE - Controlled Incremental Value Evaluation
 
 For my undergraduate thesis, I asked whether financial news could improve forecasts based on technical indicators. I used Ministral 3 8B to extract events from **39,393 news records**. All records passed the format checks, but adding the extracted features did not improve the forecasts we tested.
 
