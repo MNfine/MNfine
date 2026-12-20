@@ -3,44 +3,34 @@
   <img src="6nd1vmirw0q01.gif" alt="MNfine Pixel Art Banner" width="100%">
 </p>
 
-# Welcome — I'm MNfine
+# Hi, I’m Hồ Thị Minh Ngọc (MNfine)
 
-Hi, I'm a builder at heart — passionate about creating things that solve real problems. I’m working at the intersection of **technology**, **AI**, and **entrepreneurship**, with a mission to turn ideas into useful, scalable products.
-I'm currently an undergraduate student at the University of Information Technology, VNU-HCM (UIT), majoring in Information Technology.
+I’m a fourth-year Information Technology student at UIT, VNU-HCM. I build full-stack web applications with React, TypeScript and Python. I’ve led teams building a flight booking platform and an interactive 3D fire safety map.
 
----
+[Portfolio](https://mnfine.github.io/mnfine-portfolio/) · [Thesis overview](https://mnfine.github.io/mnfine-portfolio/#cive) · [CIVE on GitHub](https://github.com/datachain-uit/CIVE)
 
-## About Me
+## CIVE — Controlled Incremental Value Evaluation
 
-As someone driven by a startup mindset, I believe in **rapid prototyping**, **iteration**, and delivering **practical impact**. I’m especially focused on applying **AI** — not just as a trend, but as a tool to unlock real-world value.
+For my undergraduate thesis, I asked whether financial news could improve forecasts based on technical indicators. I used Ministral 3 8B to extract events from **39,393 news records**. All records passed the format checks, but adding the extracted features did not improve the forecasts we tested.
 
-My work is about:
-- Turning concepts into MVPs and demos
-- Using AI to automate, enhance, and simplify user experiences
-- Creating tools that people _actually_ want to use — in education, legal tech, and beyond
-
-Right now, I’m exploring:
-- **Legal AI** in Vietnam using RAG (Redis + OpenAI)
-- **Lightweight systems development** to understand how machines work
-- Building toward a future where AI-powered tools become affordable and meaningful for everyone
+I’m the first author of a paper submitted to **SOICT 2026**. The [research repository](https://github.com/datachain-uit/CIVE) includes the evaluation code, data and scripts for reproducing the comparisons.
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
 ### AI & Intelligent Systems
 
 | Repository             | Description                                                                                                                                    |
 | ---------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Website-SkyPlan**    | AI-powered travel planning platform integrating intelligent itinerary generation, personalized recommendations, and scalable web architecture. |
 | **VietLawBot**         | Vietnamese Legal AI Assistant leveraging RAG, Redis Stack Vector Search, LaBSE embeddings, and LLMs to provide grounded legal answers.         |
-| **bot-auto-trading**   | Automated trading platform built with Python, featuring market analysis, strategy execution, and workflow automation.                          |
 | **AI-SEO-Content-MVP** | AI-powered content generation system designed to automate SEO article creation, keyword optimization, and content workflows.                   |
 
 ### Platforms & Products
 
 | Repository                        | Description                                                                                                                                 |
 | --------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| [**SkyPlan**](https://github.com/MNfine/Website-SkyPlan) | Flight search, interactive seat selection and payments with Flask, PostgreSQL and JavaScript. |
 | **isell**                         | Marketplace platform where users can discover, validate, buy, sell, and collaborate on startup ideas, AI products, and digital innovations. |
 | **Fire-Safety-Management-System** | 3D GIS-based fire safety management system for spatial visualization, emergency response planning, and smart infrastructure monitoring.     |
 
