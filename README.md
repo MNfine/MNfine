@@ -3,7 +3,7 @@
   <img src="6nd1vmirw0q01.gif" alt="MNfine Pixel Art Banner" width="100%">
 </p>
 
-# Hi, I’m Minh Ngọc (MNfine)
+# Hi, I’m Minh Ngoc (MNfine)
 
 I’m a fourth-year Information Technology student at UIT, VNU-HCM. I build full-stack web applications with React, TypeScript and Python. I’ve led teams building a flight booking platform and an interactive 3D fire safety map.
 
